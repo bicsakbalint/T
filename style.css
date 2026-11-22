@@ -110,13 +110,19 @@ a {
     padding: 4px;
     letter-spacing: 4px;
     word-spacing: 10px;
-<<<<<<< HEAD
     font-style: oblique;
 }
 
-=======
+table,th,td {
+    background-color: rgb(126, 125, 125);
+    border-collapse: collapse;
+    margin: auto;
+    width: 20%;
+    border-bottom: 2px solid black;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    border-top: 2px solid black;
 }
->>>>>>> 099aa98facd2de847948e690f262905e679f3963
 
 .hard a:link {
     background: linear-gradient(#ff0000 20%, #f9f9f9 50%, #04ed1f 80%);
@@ -148,7 +154,6 @@ a {
     margin: auto 0;
 }
 
-<<<<<<< HEAD
 .layout {
     display: grid;
     grid-template-columns: 1fr 2fr 1fr;
@@ -178,10 +183,6 @@ a {
     .jobb {
         display: none;
     }
-=======
-.footer a:hover {
-    background: linear-gradient(#ff0000 20%, #f9f9f9 50%, #04ed1f 80%);
->>>>>>> 099aa98facd2de847948e690f262905e679f3963
 }
 
 @media (max-width:768px) {
@@ -191,17 +192,12 @@ a {
         grid-template-columns: repeat(2, 2fr);
         gap: 20px;
         grid-template-areas: "head" "nav" "közép" "foot";
-<<<<<<< HEAD
 
         img {
             width: 650px;
             margin: 0 auto;
         }
 
-=======
-        background-image: url(kecske2.jpg);
-        background-size: 768px;
->>>>>>> 099aa98facd2de847948e690f262905e679f3963
     }
 }
 
@@ -210,14 +206,11 @@ a {
         display: grid;
         grid-template-columns: 2fr;
         grid-template-areas: "head" "nav" "közép" "foot";
-<<<<<<< HEAD
 
         img {
             width: 350px;
             margin: 0 auto;
         }
-=======
->>>>>>> 099aa98facd2de847948e690f262905e679f3963
     }
 }
 
