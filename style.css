@@ -79,6 +79,11 @@ p {
     background-color: black;
 }
 
+section image {
+    margin: auto 0;
+    width: 800px;
+}
+
 header a:hover {
     background: linear-gradient(#ff0000 20%, #f9f9f9 50%, #04ed1f 80%);
 }
@@ -112,6 +117,7 @@ a {
     word-spacing: 10px;
     font-style: oblique;
 }
+
 
 table,
 th,
@@ -192,6 +198,11 @@ td {
             background-image: url(kecske2.jpg);
             background-size: 768px;
         }
+
+        .section image {
+            margin: auto 0;
+            width: 700px;
+        }
     }
 }
 
@@ -223,6 +234,10 @@ td {
             background-size: 460px;
         }
 
+        .section image {
+            margin: auto 0;
+            width: 400px;
+        }
     }
 }
 
