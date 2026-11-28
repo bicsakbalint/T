@@ -222,9 +222,7 @@ td {
             background-image: url(kecske2.jpg);
             background-size: 460px;
         }
-        .header a{
-            grid-template-columns: repeat(5, 1fr);
-        }
+
     }
 }
 
