@@ -20,10 +20,10 @@ header {
     background-image: url(kecske2.jpg);
     background-repeat: repeat;
     background-attachment: scroll;
+    background-size: 1900;
     width: 100%;
     max-width: 1900px;
     height: 300px;
-    background-size: inherit;
     grid-area: head;
     display: block;
     text-align: center;
@@ -84,7 +84,7 @@ header a:hover {
 }
 
 header a:link {
-    background-color: #ff0000;
+    background-color: #73ff00;
 }
 
 nav a:link {
@@ -221,6 +221,9 @@ td {
             grid-template-columns: 1fr;
             background-image: url(kecske2.jpg);
             background-size: 460px;
+        }
+        .header a{
+            grid-template-columns: repeat(5, 1fr);
         }
     }
 }
