@@ -86,6 +86,7 @@ section image {
 
 header a:hover {
     background: linear-gradient(#ff0000 20%, #f9f9f9 50%, #04ed1f 80%);
+    
 }
 
 header a:link {
